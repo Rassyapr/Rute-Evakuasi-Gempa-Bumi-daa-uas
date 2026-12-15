@@ -1,0 +1,1 @@
+# Rute-Evakuasi-Gempa-Bumi-daa-uas

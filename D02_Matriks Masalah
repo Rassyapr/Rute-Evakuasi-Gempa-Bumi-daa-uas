@@ -1,0 +1,6 @@
+
+| Sub-masalah | Algoritma terpilih | Fungsi dalam solusi | Alternatif yang dipertimbangkan | Alasan pemilihan |
+| :--- | :--- | :--- | :--- | :--- |
+| Mengetahui lantai mana yang masih terhubung ke pintu keluar setelah jalur terblokir | BFS | Memeriksa keterjangkauan tiap lantai ke titik kumpul pada graf yang sudah dibuang sisi terblokirnya | DFS | BFS sederhana, O(V+E), dan menjamin jumlah langkah minimum pada graf tak berbobot; DFS juga cukup untuk keterjangkauan tetapi tidak memberi jarak langkah |
+| Menentukan rute tercepat tiap lantai ke tiap pintu keluar | Dijkstra | Menghitung waktu tempuh minimum dari tiap lantai ke setiap jalur keluar berdasarkan bobot waktu | Bellman-Ford, Floyd-Warshall, A* | Bobot sisi (waktu) tidak negatif sehingga Dijkstra tepat dan efisien; Bellman-Ford berlebihan karena tidak ada bobot negatif; Floyd-Warshall O(V³) mahal bila gedung membesar; A* butuh heuristik dan hanya satu tujuan |
+| Membagi penghuni ke 4 jalur agar tidak terjadi antrean berlebih | Max-Flow | Mengalokasikan penghuni ke jalur dengan memperhitungkan kapasitas tiap jalur, sehingga terlihat bottleneck | Greedy, pemrograman dinamis, LP | Masalah ini secara alami berupa aliran dengan kapasitas; greedy mengabaikan kapasitas dan menyebabkan antrean; LP butuh solver eksternal |

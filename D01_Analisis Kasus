@@ -1,0 +1,52 @@
+# 1. Konteks 
+
+Indonesia berada di kawasan rawan gempa. Pada gedung apartemen bertingkat, saat gempa lift 
+tidak boleh dipakai sehingga seluruh penghuni bergantung pada tangga darurat. Masalah muncul 
+ketika penghuni lantai atas harus turun melalui jalur yang sama, sehingga terjadi antrean dan 
+kepadatan di tangga. Ditambah lagi, getaran gempa dapat membuat satu atau lebih jalur tidak 
+bisa dilewati. 
+Studi kasus: satu gedung apartemen 10 lantai dengan 4 jalur evakuasi (Jalur A, B, C, D; masing
+masing berupa tangga darurat dengan pintu keluar di lantai 1 menuju titik kumpul di luar 
+gedung). Asumsi Gedung : 24 penghuni per lantai, total 240 orang. 
+
+# 2. Pengguna 
+- Pengelola gedung / tim keselamatan. 
+- Petugas floor warden yang mengarahkan penghuni. 
+- Penghuni apartemen. 
+
+# 3. Problem Statement 
+Bagaimana menentukan rute dan pembagian penghuni ke 4 jalur evakuasi sehingga seluruh 
+penghuni mencapai titik kumpul dalam waktu minimum, dengan memperhitungkan jarak, 
+kapasitas tiap jalur, dan kemungkinan jalur terblokir akibat gempa? 
+
+Masalah komputasi terukur : waktu total evakuasi, jumlah penghuni yang berhasil keluar, dan 
+beban jumlah orang per jalur. 
+
+# 4. Input dan Output 
+Input 
+- Jumlah lantai (n = 10) dan jumlah penghuni per lantai. 
+- Graf Gedung : simpul dan sisi koridor dan tangga beserta panjang. 
+- Kapasitas tiap jalur. 
+- Kecepatan jalan horizontal dan kecepatan turun tangga. 
+- Daftar jalur yang terblokir. 
+Output 
+- Jalur terbaik untuk tiap lantai. 
+- Jumlah orang yang dialokasikan ke tiap jalur. 
+- Estimasi waktu evakuasi total dan jalur yang menjadi bottleneck. 
+- Daftar lantai yang tidak punya jalur keluar. 
+
+# 5. Batasan 
+- Lift tidak digunakan. 
+- Kapasitas tangga terbatas, asumsi 60 orang/menit per jalur. 
+- Kecepatan jalan 1,2 m/s (horizontal) dan 0,7 m/s turun tangga ; tinggi satu antar-lantai dengan 
+panjang lintasan tangga 6 m. 
+- Model statis : perilaku panik dan interaksi antarindividu tidak disimulasikan. 
+- Blokir jalur diketahui di awal scenario. 
+
+# 6. Kriteria Keberhasilan 
+- 100% penghuni yang masih punya jalur keluar teralokasi dan mencapai titik kumpul. 
+- Skenario normal : estimasi waktu evakuasi < 10 menit (600 detik). 
+- Skenario 1 jalur terblokir : estimasi waktu < 15 menit (900 detik). 
+- Lebih baik daripada baseline, setiap lantai memakai jalur terdekat tanpa memperhatikan kapasitas. 
+- Keluaran sesuai perhitungan manual pada contoh kecil. 
+- Program berjalan dengan benar pada variasi ukuran gedung, misalnya 5, 10, 20, 40 lantai.

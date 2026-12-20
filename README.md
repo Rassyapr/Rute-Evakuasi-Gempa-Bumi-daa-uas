@@ -19,22 +19,40 @@ Bahasa Pemrograman: Python 3.x
 
 Repository Structure
 Rute-Evakuasi-Gempa-Bumi-daa-uas/
+
 ├── .gitignore
+
 ├── README.md
+
 ├── assets/
+
 │   ├── diagrams/
+
 │   │   ├── flowchart_solusi.png
+
 │   │   └── model_graf_gedung.png
+
 │   ├── evidence/
-│   │   ├── tc01_skenario_normal.png
-│   │   ├── tc02_jalur_b_terblokir.png
-│   │   └── tc03_semua_terblokir.png
-│   └── presentation/
-│       └── slide_presentasi_d10.pdf
+
+│   │   ├── Screenshot 2026-12-20 195828.png
+
+│   │   ├── Screenshot 2026-12-20 195841.png
+
+│   │   ├── Screenshot 2026-12-20 195854.png
+
+│   │   ├── Screenshot 2026-12-20 195905.png
+
+│   │   ├── Screenshot 2026-12-20 195919.png
+
+│   │   └── Screenshot 2026-12-20 195933.png
+
 ├── docs/
+
 │   ├── Rute Evakuasi Gempa Bumi pada Apartemen 10 Lantai dengan 4 Jalur Evakuas
+
 └── src/
     └── Untitled-1.py
+
 # How to Run
 1. Pastikan lingkungan Python 3.x telah terpasang pada sistem operasi Anda
 2. Unduh atau clone repositori ini, lalu arahkan terminal ke direktori berkas kode sumber utama Untitled-1.py

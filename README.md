@@ -19,7 +19,6 @@ Bahasa Pemrograman: Python 3.x
 
 Repository Structure
 Rute-Evakuasi-Gempa-Bumi-daa-uas/
-
 ├── .gitignore
 
 ├── README.md
@@ -51,7 +50,6 @@ Rute-Evakuasi-Gempa-Bumi-daa-uas/
 │   ├── Rute Evakuasi Gempa Bumi pada Apartemen 10 Lantai dengan 4 Jalur Evakuas
 
 └── src/
-
     └── Untitled-1.py
 
 # How to Run

@@ -51,6 +51,7 @@ Rute-Evakuasi-Gempa-Bumi-daa-uas/
 │   ├── Rute Evakuasi Gempa Bumi pada Apartemen 10 Lantai dengan 4 Jalur Evakuas
 
 └── src/
+
     └── Untitled-1.py
 
 # How to Run
@@ -68,6 +69,7 @@ Kompleksitas Waktu   : O(V + E)
 
 Kompleksitas Ruang   : O(V)
 
+
 Algoritma            : Dijkstra
 
 Fungsi dalam Solusi  : Menghitung waktu tempuh minimum dari tiap lantai ke pintu keluar berdasarkan bobot waktu
@@ -76,6 +78,7 @@ Kompleksitas Waktu   : O((V + E)log V)
 
 Kompleksitas Ruang   : O(V + E)
 
+
 Algoritma            : Edmonds-Karp
 
 Fungsi dalam Solusi  : Mengalokasikan penghuni ke 4 jalur sesuai kapasitas dan mendeteksi jalur bottleneck
@@ -83,6 +86,7 @@ Fungsi dalam Solusi  : Mengalokasikan penghuni ke 4 jalur sesuai kapasitas dan m
 Kompleksitas Waktu   : O(V . E^2)
 
 Kompleksitas Ruang   : O(V^2)
+
 
 Test ID          : TC-01
 
@@ -94,6 +98,7 @@ Actual Result    : Waktu: ~200 detik
 
 Status           : PASSED
 
+
 Test ID          : TC-02
 
 Skenario Uji     : 1 Jalur Terblokir (Jalur B terblokir di bawah lantai 5)
@@ -103,6 +108,7 @@ Expected Result  : Alokasi beralih ke Jalur A, C, D
 Actual Result    : Berhasil dialihkan (~225 detik)
 
 Status           : PASSED
+
 
 Test ID          : TC-03
 

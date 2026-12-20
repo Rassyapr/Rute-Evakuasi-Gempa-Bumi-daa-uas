@@ -80,9 +80,13 @@ Mata Kuliah  : Desain dan Analisis Algoritma
 Prodi        : Informatika, Universitas Pembangunan Jaya
 
 Nama                   : Rassya Pratama Ramadhan
+
 NIM                    : 2025071021
+
 Pembagian Tugas Utama  : Analisis kasus & desain solusi (D01–D03), implementasi kode Python & dataset (D04–D05), trace & analisis kompleksitas (D06–D07), pengujian (D08–D09), slide presentasi (D10), serta penyusunan artikel ilmiah/publikasi (D11–D13). Model graf, Code Program, Evidence, Github.
 
 Nama                   : Fatih Arsa Bayanaka
+
 NIM                    : 2025071024
+
 Pembagian Tugas Utama  : PPT Presentasi, Editing video, Docs membantu sedikit

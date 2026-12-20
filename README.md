@@ -19,6 +19,7 @@ Bahasa Pemrograman: Python 3.x
 
 Repository Structure
 Rute-Evakuasi-Gempa-Bumi-daa-uas/
+
 ├── .gitignore
 
 ├── README.md
